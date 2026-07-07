@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-maroon: #800000;
+  --color-maroon-dark: #5C0000;
+  --color-maroon-light: #FFF5F5;
+  --color-maroon-accent: #A82020;
+  --color-genz-dark: #121214;
+  --color-genz-card: #1E1E22;
+  --color-genz-accent: #E5E7EB; /* Pearl/light grey white */
+  --color-genz-lime: #F3F4F6; /* Ice white */
+}
+
+/* Custom scrollbar to match GenZ Shop aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fcfcfc;
+  color: #1e293b;
+  overflow-x: hidden;
+}
+
+/* Beautiful custom smooth animations */
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translateY(0) scale(1.1);
+  }
+  50% {
+    transform: translateY(-8px) scale(1.14);
+  }
+}
+
+@keyframes float-medium {
+  0%, 100% {
+    transform: translateY(0) rotate(12deg) scale(1.0);
+  }
+  50% {
+    transform: translateY(-12px) rotate(8deg) scale(1.06);
+  }
+}
+
+@keyframes float-simple {
+  0%, 100% {
+    transform: translateY(0) scale(1.0);
+  }
+  50% {
+    transform: translateY(-10px) scale(1.08);
+  }
+}
+
+@keyframes text-glow-shimmer {
+  0%, 100% {
+    opacity: 0.8;
+    text-shadow: 0 0 2px rgba(252, 211, 77, 0.2);
+  }
+  50% {
+    opacity: 1;
+    text-shadow: 0 0 12px rgba(252, 211, 77, 0.8), 0 0 4px rgba(252, 211, 77, 0.4);
+  }
+}
+
+@keyframes text-slide-up {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in-left {
+  0% {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-float-gentle {
+  animation: float-gentle 5s ease-in-out infinite;
+}
+
+.animate-float-medium {
+  animation: float-medium 4.5s ease-in-out infinite;
+}
+
+.animate-float-simple {
+  animation: float-simple 6s ease-in-out infinite;
+}
+
+.animate-text-glow {
+  animation: text-glow-shimmer 2s ease-in-out infinite;
+}
+
+.animate-text-slide-up {
+  animation: text-slide-up 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-slide-in-left {
+  animation: slide-in-left 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Custom glow effects for modern styling */
+.glow-accent {
+  box-shadow: 0 0 15px rgba(128, 0, 0, 0.15);
+}
+
+.glow-maroon {
+  box-shadow: 0 0 15px rgba(128, 0, 0, 0.25);
+}
+
+.glow-lime {
+  box-shadow: 0 0 15px rgba(243, 244, 246, 0.3);
+}
+
+/* Continuous smooth floating and moving text animations */
+@keyframes text-drift-smooth {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-text-drift {
+  animation: text-drift-smooth 4.5s ease-in-out infinite;
+}
+
+@keyframes text-slide-gentle {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+}
+
+.animate-text-slide-gentle {
+  animation: text-slide-gentle 6s ease-in-out infinite;
+}
+
+@keyframes text-scale-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.02);
+    opacity: 0.96;
+  }
+}
+
+.animate-text-pulse-gentle {
+  animation: text-scale-pulse 5s ease-in-out infinite;
+}
+

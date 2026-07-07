@@ -1,0 +1,6 @@
+{
+  "name": "GenZ Shop",
+  "description": "A premium Shopee-like e-commerce platform for Gen Z kids & teen fashion in an elegant Maroon & White signature theme. Features integrated social lookbook, AI lifestyle stylist recommendation engine, and an Admin vs Buyer console to manage products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
